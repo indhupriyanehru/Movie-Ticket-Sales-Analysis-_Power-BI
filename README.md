@@ -20,8 +20,6 @@ An interactive Power BI dashboard built to analyze movie ticket sales, revenue p
 - **Time Slot Analysis:** Compare sales across different time slots
 - **Interactive Slicers:** Filter the dashboard by month and genre
 
-##Dashboard Preview
-
 ## Project Objectives
 - Analyze movie ticket sales and revenue trends.
 - Compare theatre and movie performance.
