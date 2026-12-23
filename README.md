@@ -39,7 +39,7 @@ An interactive Power BI dashboard built to analyze movie ticket sales, revenue p
 ##  Project Files
 - Power_BI_project.pbix — Power BI dashboard file
 - Movie_Sales_PowerBI_Dashboard.png — Dashboard screenshot
-- movie_theater_sales_messy.xlsx — Excel dataset, if included
+- movie_theater_sales_messy.xlsx — Excel dataset.
 
 ##Author
 Indhupriya Nehru
