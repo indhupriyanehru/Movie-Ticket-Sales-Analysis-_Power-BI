@@ -1,6 +1,5 @@
 # Movie-Ticket-Sales-Analysis-_Power-BI
 Interactive Power BI dashboard analyzing movie ticket sales, revenue trends, and theatre performance.
-# Movie Ticket Sales Analysis Dashboard
 
 ## Project Overview
 An interactive Power BI dashboard built to analyze movie ticket sales, revenue performance, and theatre operations. This project transforms raw sales data into meaningful insights through visualizations and interactive filters.
